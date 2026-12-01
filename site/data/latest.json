@@ -1,107 +1,107 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T16:21:38.405861+00:00",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T23:18:20.527244+00:00",
   "sources": [
-    "Google DeepMind",
     "Hugging Face",
+    "OpenAI",
     "TechCrunch AI"
   ],
   "items": [
     {
-      "fingerprint": "c874af699c4c72c0d81c8c584ae7be5523d60cd91f8575c37cb8d8fa9353fd24",
+      "fingerprint": "8bbdab30c11c9c8a85ba79e936736be7999638d7afc9d12417c082ec880f8b36",
+      "source": "TechCrunch AI",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
+      "publishedAt": "2026-12-01T21:31:12+00:00",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
+    },
+    {
+      "fingerprint": "7a6f14335765d8341c177fcd9fa12acd57574cc43cf812cfc740f33bfea2360e",
+      "source": "TechCrunch AI",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+      "publishedAt": "2026-12-01T21:21:29+00:00",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+    },
+    {
+      "fingerprint": "8d7d44243e1bb8ff1e3e820f7aa3f8aaebb2df1ffbe1b624270ebb0d3b2ce800",
+      "source": "TechCrunch AI",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+      "publishedAt": "2026-12-01T20:50:04+00:00",
+      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
+    },
+    {
+      "fingerprint": "d4e731af169e011714fceadf59ec44c458fd0c380476ea0091e6d86d91a12da0",
+      "source": "TechCrunch AI",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations",
+      "publishedAt": "2026-12-01T20:16:23+00:00",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
+    },
+    {
+      "fingerprint": "87f9658ef8e4396cce897e3486794b11c852b8332ecd0e039005cc39058e0a72",
+      "source": "TechCrunch AI",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale",
+      "publishedAt": "2026-12-01T20:11:18+00:00",
+      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
+    },
+    {
+      "fingerprint": "6ae7758d0cf7c670e885b38aff3174204b97a71fb274743a99c3a23d5e3e7325",
+      "source": "TechCrunch AI",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+      "publishedAt": "2026-12-01T18:59:25+00:00",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+    },
+    {
+      "fingerprint": "935166904b74b3396505f7dcf8c3a7ba42cb10c38bb859a3ff1b805e846bc143",
+      "source": "TechCrunch AI",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "publishedAt": "2026-12-01T17:45:00+00:00",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
+    },
+    {
+      "fingerprint": "319b5b721bfed177b1674d82dee2ea4b5d6fb287291a004aadd3572a4501eda3",
+      "source": "TechCrunch AI",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+      "publishedAt": "2026-12-01T17:15:52+00:00",
+      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing."
+    },
+    {
+      "fingerprint": "23dbbf470a2a0b72ace56f772d8c0f0385726cd2d3cc4ed98c568965ae3729e9",
+      "source": "OpenAI",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "publishedAt": "2026-12-01T16:30:00+00:00",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+    },
+    {
+      "fingerprint": "1c05aa84154eb3fdb53d663f003888eb4b9a662e3e462b6a1c163aeb9e1a0cb1",
+      "source": "TechCrunch AI",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
+      "publishedAt": "2026-12-01T16:01:24+00:00",
+      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic."
+    },
+    {
+      "fingerprint": "5f50fdbf95a0be2cf5b686c5779d81880d4e1a78332367f9f026011f636be536",
       "source": "Hugging Face",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "link": "https://huggingface.co/blog/allenai/olmicro",
-      "publishedAt": "2026-11-30T16:17:39+00:00",
-      "summary": "Introducing Olmicro: Small, efficient hybrid models built in the open"
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "publishedAt": "2026-12-01T15:56:55+00:00",
+      "summary": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments"
     },
     {
-      "fingerprint": "b7a2a02e8abb4e1721684039b7943df7d6f7795084095c5b6176e54eaacaffa2",
-      "source": "TechCrunch AI",
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
-      "publishedAt": "2026-11-30T16:15:45+00:00",
-      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
-    },
-    {
-      "fingerprint": "d25024214498d4e6452008a3842c182276555b8615d9b188aedf21cf4b9ede46",
-      "source": "TechCrunch AI",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
-      "publishedAt": "2026-11-30T15:59:45+00:00",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
-    },
-    {
-      "fingerprint": "452bcff4bbdf64a6ca19c03a29d464d5ba4b988bfd7b838076efd1435a7214d2",
-      "source": "TechCrunch AI",
-      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
-      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
-      "publishedAt": "2026-11-30T15:45:19+00:00",
-      "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer."
-    },
-    {
-      "fingerprint": "2c870cc550ca12736840bea1a7810183b92cc49f5b901d9aa824afa455904354",
+      "fingerprint": "08548712eeaeae9c6e355005db6014b6ce666b93cd3e8241414c23a14ae1b915",
       "source": "Hugging Face",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "publishedAt": "2026-11-30T15:10:01+00:00",
-      "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
-    },
-    {
-      "fingerprint": "32bdec65a311640618d3e106db32e2ab9444e7d9544051d0be32e6686f12125e",
-      "source": "TechCrunch AI",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
-      "publishedAt": "2026-11-30T15:05:53+00:00",
-      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets."
-    },
-    {
-      "fingerprint": "2ac5c512099fb296dd41effeaf574ce17f02d3a1d9d7972c0b757b4eda2f7702",
-      "source": "Google DeepMind",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "publishedAt": "2026-11-30T15:00:00+00:00",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
-    },
-    {
-      "fingerprint": "c8ff1853be43e58ba88690f25320111179bce7a6ae54f5629e3278e4d36fae4b",
-      "source": "TechCrunch AI",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
-      "publishedAt": "2026-11-30T14:23:06+00:00",
-      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts"
-    },
-    {
-      "fingerprint": "36423d53a3295f693c4b4861a9de8b468a8f2ec5b2a69055e1ab908a5375049b",
-      "source": "TechCrunch AI",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
-      "publishedAt": "2026-11-30T14:11:43+00:00",
-      "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue."
-    },
-    {
-      "fingerprint": "e53598796579108f61f476d97c0d297691bb8e3905885e14b6bbedb16a15407b",
-      "source": "Hugging Face",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "link": "https://huggingface.co/blog/nvidia/autofa",
-      "publishedAt": "2026-11-30T13:56:10+00:00",
-      "summary": "AutoFA: Towards Targeted AI Improvement"
-    },
-    {
-      "fingerprint": "06481048902983348e577a1d9a39b9360f59a4afccb112e3fb43cbe99ec57065",
-      "source": "TechCrunch AI",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
-      "publishedAt": "2026-11-30T13:47:50+00:00",
-      "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rol..."
-    },
-    {
-      "fingerprint": "2c79cec7ff6362768f4de839a8a983c33e4cfa5e8dc5563d013c636bc6c3c980",
-      "source": "Hugging Face",
-      "title": "Edge AI in wonderland",
-      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "publishedAt": "2026-11-30T11:16:32+00:00",
-      "summary": "Edge AI in wonderland"
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "publishedAt": "2026-12-01T15:50:26+00:00",
+      "summary": "Harness Engineering Through Configuration: What VAKRA Taught CUGA"
     }
   ]
 }
