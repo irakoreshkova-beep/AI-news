@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-01T23:18:20.527244+00:00",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T04:26:45.893128+00:00",
   "sources": [
     "Hugging Face",
     "OpenAI",
@@ -8,100 +8,100 @@
   ],
   "items": [
     {
-      "fingerprint": "8bbdab30c11c9c8a85ba79e936736be7999638d7afc9d12417c082ec880f8b36",
+      "fingerprint": "5e6cf81b9518d9cf6d263f76c694ed9645d5168229c058600f1ec1096dca2691",
       "source": "TechCrunch AI",
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
-      "publishedAt": "2026-12-01T21:31:12+00:00",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+      "publishedAt": "2026-12-03T02:10:36+00:00",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
     },
     {
-      "fingerprint": "7a6f14335765d8341c177fcd9fa12acd57574cc43cf812cfc740f33bfea2360e",
+      "fingerprint": "e7e02cce0feaf579f510c3d16ad0918c01a1782fcac63cea67e6715712c0dcff",
       "source": "TechCrunch AI",
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
-      "publishedAt": "2026-12-01T21:21:29+00:00",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
+      "publishedAt": "2026-12-02T20:46:53+00:00",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
     },
     {
-      "fingerprint": "8d7d44243e1bb8ff1e3e820f7aa3f8aaebb2df1ffbe1b624270ebb0d3b2ce800",
-      "source": "TechCrunch AI",
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
-      "publishedAt": "2026-12-01T20:50:04+00:00",
-      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
-    },
-    {
-      "fingerprint": "d4e731af169e011714fceadf59ec44c458fd0c380476ea0091e6d86d91a12da0",
-      "source": "TechCrunch AI",
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations",
-      "publishedAt": "2026-12-01T20:16:23+00:00",
-      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
-    },
-    {
-      "fingerprint": "87f9658ef8e4396cce897e3486794b11c852b8332ecd0e039005cc39058e0a72",
-      "source": "TechCrunch AI",
-      "title": "Meta’s Muse Charm is officially on sale",
-      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale",
-      "publishedAt": "2026-12-01T20:11:18+00:00",
-      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
-    },
-    {
-      "fingerprint": "6ae7758d0cf7c670e885b38aff3174204b97a71fb274743a99c3a23d5e3e7325",
-      "source": "TechCrunch AI",
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
-      "publishedAt": "2026-12-01T18:59:25+00:00",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
-    },
-    {
-      "fingerprint": "935166904b74b3396505f7dcf8c3a7ba42cb10c38bb859a3ff1b805e846bc143",
-      "source": "TechCrunch AI",
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
-      "publishedAt": "2026-12-01T17:45:00+00:00",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
-    },
-    {
-      "fingerprint": "319b5b721bfed177b1674d82dee2ea4b5d6fb287291a004aadd3572a4501eda3",
-      "source": "TechCrunch AI",
-      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
-      "publishedAt": "2026-12-01T17:15:52+00:00",
-      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing."
-    },
-    {
-      "fingerprint": "23dbbf470a2a0b72ace56f772d8c0f0385726cd2d3cc4ed98c568965ae3729e9",
+      "fingerprint": "ac1604b98642047bae5e94b8cdbd4a3f44326b208de72739cf4c9b0e08931500",
       "source": "OpenAI",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "link": "https://openai.com/index/openai-aws-reinvent-2026",
-      "publishedAt": "2026-12-01T16:30:00+00:00",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+      "title": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "publishedAt": "2026-12-02T20:00:00+00:00",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
     },
     {
-      "fingerprint": "1c05aa84154eb3fdb53d663f003888eb4b9a662e3e462b6a1c163aeb9e1a0cb1",
+      "fingerprint": "17df90017f3bb28dda98e707a7312fd3d02bfc27237fff5d09a225df2246d6c0",
+      "source": "OpenAI",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "publishedAt": "2026-12-02T20:00:00+00:00",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+    },
+    {
+      "fingerprint": "1340d06a4a352c0db5f651c88b1e685e8e7681a4616abb9b9cc27c8c87a6acf4",
       "source": "TechCrunch AI",
-      "title": "Google expands its tools for publishers as search traffic dries up",
-      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
-      "publishedAt": "2026-12-01T16:01:24+00:00",
-      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic."
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+      "publishedAt": "2026-12-02T19:29:16+00:00",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
     },
     {
-      "fingerprint": "5f50fdbf95a0be2cf5b686c5779d81880d4e1a78332367f9f026011f636be536",
-      "source": "Hugging Face",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "publishedAt": "2026-12-01T15:56:55+00:00",
-      "summary": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments"
+      "fingerprint": "1d921285142145ee5f6c39548c00cd3744379044107d49473a5d094e53993052",
+      "source": "TechCrunch AI",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
+      "publishedAt": "2026-12-02T17:02:00+00:00",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
     },
     {
-      "fingerprint": "08548712eeaeae9c6e355005db6014b6ce666b93cd3e8241414c23a14ae1b915",
+      "fingerprint": "908fa0f8b760e2ad05fcc6af35e0d76e4f47b23875e66e02664bfabecae18171",
+      "source": "TechCrunch AI",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
+      "publishedAt": "2026-12-02T16:55:23+00:00",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+    },
+    {
+      "fingerprint": "cf957148b04499fca43bf3e6e4a444add69eb7823bf7545184eeb340ab54c575",
+      "source": "TechCrunch AI",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
+      "publishedAt": "2026-12-02T16:00:00+00:00",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+    },
+    {
+      "fingerprint": "77ad81e61e6b010c76de59543a38194c191714f26ae5d5e70a0fe79c0fa446ed",
       "source": "Hugging Face",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "publishedAt": "2026-12-01T15:50:26+00:00",
-      "summary": "Harness Engineering Through Configuration: What VAKRA Taught CUGA"
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "publishedAt": "2026-12-02T15:59:23+00:00",
+      "summary": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
+    },
+    {
+      "fingerprint": "ba59afd719d32e050b34c86a1343874a92dcd3b033f8a75ff382ce7c6e6dcc60",
+      "source": "Hugging Face",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "publishedAt": "2026-12-02T15:06:47+00:00",
+      "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+    },
+    {
+      "fingerprint": "760bd61fedb78722ca536134641f590822341575c8e2811faf456907bda1bec8",
+      "source": "TechCrunch AI",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+      "publishedAt": "2026-12-02T14:35:00+00:00",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
+    },
+    {
+      "fingerprint": "38f21ebdad66e62fc1ba2e6c7e7ab2e30b309c08e405903911d76f1f393cb300",
+      "source": "TechCrunch AI",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "publishedAt": "2026-12-02T14:00:00+00:00",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
     }
   ]
 }
