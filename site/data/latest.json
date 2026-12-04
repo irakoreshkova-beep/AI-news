@@ -1,107 +1,107 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T04:26:45.893128+00:00",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:38:37.600161+00:00",
   "sources": [
+    "Google DeepMind",
     "Hugging Face",
-    "OpenAI",
     "TechCrunch AI"
   ],
   "items": [
     {
-      "fingerprint": "5e6cf81b9518d9cf6d263f76c694ed9645d5168229c058600f1ec1096dca2691",
+      "fingerprint": "6346d314699f859f4315bfbff354607c1819f0d2663e5b8cd9bf4eda6ab07547",
       "source": "TechCrunch AI",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-      "publishedAt": "2026-12-03T02:10:36+00:00",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+      "publishedAt": "2026-12-04T00:35:52+00:00",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
     },
     {
-      "fingerprint": "e7e02cce0feaf579f510c3d16ad0918c01a1782fcac63cea67e6715712c0dcff",
+      "fingerprint": "5e7ff360f69c7a2cae1088605571d9066a9b2c992165d752a74e31ad2833e24c",
       "source": "TechCrunch AI",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
-      "publishedAt": "2026-12-02T20:46:53+00:00",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+      "publishedAt": "2026-12-04T00:14:12+00:00",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
     },
     {
-      "fingerprint": "ac1604b98642047bae5e94b8cdbd4a3f44326b208de72739cf4c9b0e08931500",
-      "source": "OpenAI",
-      "title": "The demand for frontier intelligence",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "publishedAt": "2026-12-02T20:00:00+00:00",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-    },
-    {
-      "fingerprint": "17df90017f3bb28dda98e707a7312fd3d02bfc27237fff5d09a225df2246d6c0",
-      "source": "OpenAI",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "link": "https://openai.com/business/customer-stories/leave-a-nest",
-      "publishedAt": "2026-12-02T20:00:00+00:00",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
-    },
-    {
-      "fingerprint": "1340d06a4a352c0db5f651c88b1e685e8e7681a4616abb9b9cc27c8c87a6acf4",
-      "source": "TechCrunch AI",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
-      "publishedAt": "2026-12-02T19:29:16+00:00",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
-    },
-    {
-      "fingerprint": "1d921285142145ee5f6c39548c00cd3744379044107d49473a5d094e53993052",
-      "source": "TechCrunch AI",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
-      "publishedAt": "2026-12-02T17:02:00+00:00",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
-    },
-    {
-      "fingerprint": "908fa0f8b760e2ad05fcc6af35e0d76e4f47b23875e66e02664bfabecae18171",
-      "source": "TechCrunch AI",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
-      "publishedAt": "2026-12-02T16:55:23+00:00",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
-    },
-    {
-      "fingerprint": "cf957148b04499fca43bf3e6e4a444add69eb7823bf7545184eeb340ab54c575",
-      "source": "TechCrunch AI",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
-      "publishedAt": "2026-12-02T16:00:00+00:00",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
-    },
-    {
-      "fingerprint": "77ad81e61e6b010c76de59543a38194c191714f26ae5d5e70a0fe79c0fa446ed",
+      "fingerprint": "862ed05bd947d0f2d9b260801abdee5022b2a126709b59b7266934e2a015bd06",
       "source": "Hugging Face",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "link": "https://huggingface.co/blog/allenai/molmoweb2",
-      "publishedAt": "2026-12-02T15:59:23+00:00",
-      "summary": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "link": "https://huggingface.co/blog/qwen4",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device"
     },
     {
-      "fingerprint": "ba59afd719d32e050b34c86a1343874a92dcd3b033f8a75ff382ce7c6e6dcc60",
+      "fingerprint": "d2d666a75b4fad8a45cfeae3708cb97f7603d19ced7a1061f0b87713dc3d3cfd",
+      "source": "TechCrunch AI",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+      "publishedAt": "2026-12-03T22:22:38+00:00",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+    },
+    {
+      "fingerprint": "7ca106572408f08069933e2895da343ca79d310495cd91568e76b35ee9544b85",
+      "source": "TechCrunch AI",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+      "publishedAt": "2026-12-03T19:59:55+00:00",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+    },
+    {
+      "fingerprint": "a685c33a90b4c2c467d041d6f5e956b16cf9ee495eee730c91479cd108073de7",
+      "source": "TechCrunch AI",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "publishedAt": "2026-12-03T19:52:11+00:00",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
+    },
+    {
+      "fingerprint": "fa8fbdbec8d273045b6e16c1db21d56ab00ac7c790c441d61e529f6ab14d3be6",
+      "source": "Google DeepMind",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "publishedAt": "2026-12-03T18:00:00+00:00",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
+    },
+    {
+      "fingerprint": "f467e18dc44dbe492c1a3d1a734a1a7e9d0c5f028281a04beb8ce21383f0706d",
+      "source": "TechCrunch AI",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
+      "publishedAt": "2026-12-03T17:36:34+00:00",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
+    },
+    {
+      "fingerprint": "d57744c83f54946c0a82719d00734b831e9bc79b6df2a21d6acf8cd90b9b6f5c",
+      "source": "Google DeepMind",
+      "title": "The latest AI news we announced in November 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "summary": "Here are Google’s latest AI updates from November 2026"
+    },
+    {
+      "fingerprint": "e9fcd064231ad822910a9eb407571aec7ab3b2f82409b4abab1cb910de95c91b",
+      "source": "TechCrunch AI",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+      "publishedAt": "2026-12-03T16:40:08+00:00",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
+    },
+    {
+      "fingerprint": "406372bd2e30ba1fd55de62b807b21d5ee8c9fac9847eeb683a9d1ab60734d28",
+      "source": "TechCrunch AI",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+      "publishedAt": "2026-12-03T16:27:49+00:00",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million."
+    },
+    {
+      "fingerprint": "4bc1b265f54763e0590579743e42e0a8ab97819d6fcb91ea2cd3fdbc4b92713c",
       "source": "Hugging Face",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "publishedAt": "2026-12-02T15:06:47+00:00",
-      "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
-    },
-    {
-      "fingerprint": "760bd61fedb78722ca536134641f590822341575c8e2811faf456907bda1bec8",
-      "source": "TechCrunch AI",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
-      "publishedAt": "2026-12-02T14:35:00+00:00",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
-    },
-    {
-      "fingerprint": "38f21ebdad66e62fc1ba2e6c7e7ab2e30b309c08e405903911d76f1f393cb300",
-      "source": "TechCrunch AI",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
-      "publishedAt": "2026-12-02T14:00:00+00:00",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "publishedAt": "2026-12-03T15:55:32+00:00",
+      "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
     }
   ]
 }

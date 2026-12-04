@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:38:37.600161+00:00",
+  "sources": [
+    "Google DeepMind",
+    "Hugging Face",
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "6346d314699f859f4315bfbff354607c1819f0d2663e5b8cd9bf4eda6ab07547",
+      "source": "TechCrunch AI",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+      "publishedAt": "2026-12-04T00:35:52+00:00",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+    },
+    {
+      "fingerprint": "5e7ff360f69c7a2cae1088605571d9066a9b2c992165d752a74e31ad2833e24c",
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+      "publishedAt": "2026-12-04T00:14:12+00:00",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+    },
+    {
+      "fingerprint": "862ed05bd947d0f2d9b260801abdee5022b2a126709b59b7266934e2a015bd06",
+      "source": "Hugging Face",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "link": "https://huggingface.co/blog/qwen4",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device"
+    },
+    {
+      "fingerprint": "d2d666a75b4fad8a45cfeae3708cb97f7603d19ced7a1061f0b87713dc3d3cfd",
+      "source": "TechCrunch AI",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+      "publishedAt": "2026-12-03T22:22:38+00:00",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+    },
+    {
+      "fingerprint": "7ca106572408f08069933e2895da343ca79d310495cd91568e76b35ee9544b85",
+      "source": "TechCrunch AI",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+      "publishedAt": "2026-12-03T19:59:55+00:00",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+    },
+    {
+      "fingerprint": "a685c33a90b4c2c467d041d6f5e956b16cf9ee495eee730c91479cd108073de7",
+      "source": "TechCrunch AI",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "publishedAt": "2026-12-03T19:52:11+00:00",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
+    },
+    {
+      "fingerprint": "fa8fbdbec8d273045b6e16c1db21d56ab00ac7c790c441d61e529f6ab14d3be6",
+      "source": "Google DeepMind",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "publishedAt": "2026-12-03T18:00:00+00:00",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
+    },
+    {
+      "fingerprint": "f467e18dc44dbe492c1a3d1a734a1a7e9d0c5f028281a04beb8ce21383f0706d",
+      "source": "TechCrunch AI",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
+      "publishedAt": "2026-12-03T17:36:34+00:00",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
+    },
+    {
+      "fingerprint": "d57744c83f54946c0a82719d00734b831e9bc79b6df2a21d6acf8cd90b9b6f5c",
+      "source": "Google DeepMind",
+      "title": "The latest AI news we announced in November 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "summary": "Here are Google’s latest AI updates from November 2026"
+    },
+    {
+      "fingerprint": "e9fcd064231ad822910a9eb407571aec7ab3b2f82409b4abab1cb910de95c91b",
+      "source": "TechCrunch AI",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+      "publishedAt": "2026-12-03T16:40:08+00:00",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
+    },
+    {
+      "fingerprint": "406372bd2e30ba1fd55de62b807b21d5ee8c9fac9847eeb683a9d1ab60734d28",
+      "source": "TechCrunch AI",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+      "publishedAt": "2026-12-03T16:27:49+00:00",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million."
+    },
+    {
+      "fingerprint": "4bc1b265f54763e0590579743e42e0a8ab97819d6fcb91ea2cd3fdbc4b92713c",
+      "source": "Hugging Face",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "publishedAt": "2026-12-03T15:55:32+00:00",
+      "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+    }
+  ]
+}
