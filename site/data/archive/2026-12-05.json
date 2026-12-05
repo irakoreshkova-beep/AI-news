@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T13:54:41.313795+00:00",
+  "sources": [
+    "Hugging Face",
+    "OpenAI",
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "e41028bd43dcfe702f97b14d87f1003e9422aa551390c5a70aebc4c458eb057e",
+      "source": "TechCrunch AI",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+      "publishedAt": "2026-12-05T01:29:08+00:00",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+    },
+    {
+      "fingerprint": "9c3450518abb56850597088f6b39c202619eff36357dbf82ef4feed793245124",
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "publishedAt": "2026-12-05T00:14:47+00:00",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+    },
+    {
+      "fingerprint": "90593a1094bb038a1782f8e3cd85bc3291254f2f65d062aeff9a9d0eae9747e9",
+      "source": "TechCrunch AI",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "publishedAt": "2026-12-04T22:07:35+00:00",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+    },
+    {
+      "fingerprint": "e69f1c9bf26622b58ada5c4633be1dd27ba1aee651f6f825f059db9be62c1c0a",
+      "source": "TechCrunch AI",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+      "publishedAt": "2026-12-04T21:02:42+00:00",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+    },
+    {
+      "fingerprint": "6e73ec940e0db9cee613ab3b51d6a160678d0637bb8066b88635c55c3947ef72",
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+      "publishedAt": "2026-12-04T18:52:15+00:00",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+    },
+    {
+      "fingerprint": "7331db8582a77eb2acf844e24289c5fb66d30a51dbcfbbcef6f0861c2e739bbc",
+      "source": "OpenAI",
+      "title": "Expanding AI access for California’s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "publishedAt": "2026-12-04T16:00:00+00:00",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    },
+    {
+      "fingerprint": "76f245c7701b55b0341b6e93b3a882e22f1643fcaa6aaae8179f230c621bdb19",
+      "source": "Hugging Face",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "publishedAt": "2026-12-04T15:30:06+00:00",
+      "summary": "Ash: a leading Physical AI model built for the edge"
+    },
+    {
+      "fingerprint": "0041d3e1e2aa3ddd1ee8e3ecdefdc6464bf6f1e0c7d3893e040bef35151f4b18",
+      "source": "TechCrunch AI",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "publishedAt": "2026-12-04T13:00:00+00:00",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+    }
+  ]
+}
