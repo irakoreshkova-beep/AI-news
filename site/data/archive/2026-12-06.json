@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T14:02:53.920120+00:00",
+  "sources": [
+    "OpenAI",
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "4ff44bc2bdf1d367a09e35dd681e5623fdf6e9e273632ef19e78520fbb2c65f0",
+      "source": "TechCrunch AI",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "publishedAt": "2026-12-05T20:22:40+00:00",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    },
+    {
+      "fingerprint": "436970dd2712be3a0c7a4d24002bf5fc5eb2d6bf0f5820dda419ef9493563f23",
+      "source": "TechCrunch AI",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "publishedAt": "2026-12-05T18:51:03+00:00",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    },
+    {
+      "fingerprint": "cddd7ebbd986813f792364fc3e57af66631a8a37af2ae0719c7aad2e2dd74b59",
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "publishedAt": "2026-12-05T16:45:11+00:00",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+    },
+    {
+      "fingerprint": "89334d6e22fbb8d2287b94fef9ec466bf2fb1fe03dd5ddb5249c94397da1bba7",
+      "source": "OpenAI",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "publishedAt": "2026-12-05T09:00:00+00:00",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+    }
+  ]
+}
