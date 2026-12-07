@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T16:29:33.176332+00:00",
+  "sources": [
+    "Hugging Face",
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "858467371f3a16207dee42a6da0c9d61404758a72f681bb4a47bbc10fa146f61",
+      "source": "TechCrunch AI",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+      "publishedAt": "2026-12-07T15:47:33+00:00",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+    },
+    {
+      "fingerprint": "798f3325e3cbf2365354095fb6aceaa9ca60e444d3ca877f02753da3aa677363",
+      "source": "TechCrunch AI",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+      "publishedAt": "2026-12-07T14:09:15+00:00",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+    },
+    {
+      "fingerprint": "1edcb41f1598007f82ceab1ec3a3d33be40bbafb305f73ea7779c6b296b4d5c6",
+      "source": "TechCrunch AI",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation"
+    },
+    {
+      "fingerprint": "b2803a80fbd039f4dce2575458575a89405a07f0d88c99f04afffa8a211b7e7b",
+      "source": "TechCrunch AI",
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
+      "publishedAt": "2026-12-07T13:00:00+00:00",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+    },
+    {
+      "fingerprint": "e1eb502df54059636244be4f12dfa7e94905e3dd098f5a5d1c20e33d9962774b",
+      "source": "Hugging Face",
+      "title": "Harness Adapters for All, Now!",
+      "link": "https://huggingface.co/blog/harness-adapters-for-all",
+      "publishedAt": "2026-12-07T00:00:00+00:00",
+      "summary": "Harness Adapters for All, Now!"
+    },
+    {
+      "fingerprint": "662cd1600f1323c0a7310089c4beaee6e2449285de0e454ca1b35629b5d8adf4",
+      "source": "TechCrunch AI",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "publishedAt": "2026-12-06T21:42:49+00:00",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
+    },
+    {
+      "fingerprint": "7f1fd450a5dcdcc3430524ce566cb186e2d6d81ae284389d03e5b51592419d32",
+      "source": "TechCrunch AI",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+      "publishedAt": "2026-12-06T21:03:40+00:00",
+      "summary": "This was probably inevitable."
+    },
+    {
+      "fingerprint": "41d3b1f44ccecbd71c7d96365ae2a68d0a5875a318526f36627deb046ad10e65",
+      "source": "TechCrunch AI",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+      "publishedAt": "2026-12-06T20:29:22+00:00",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+    },
+    {
+      "fingerprint": "bfc95f9ac867a8bd1cbfbd8329c083e166e2a1d6e4dd285547b264092d36d03f",
+      "source": "TechCrunch AI",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "publishedAt": "2026-12-06T16:32:36+00:00",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+    }
+  ]
+}
