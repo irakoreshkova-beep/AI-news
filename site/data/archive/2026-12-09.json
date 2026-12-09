@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T18:33:35.761776+00:00",
+  "sources": [
+    "Google DeepMind",
+    "Hugging Face",
+    "OpenAI",
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "c7d4f148f4e364630b897eb198642f388a05c59c566a0e2b0f970d3b12648519",
+      "source": "TechCrunch AI",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+      "publishedAt": "2026-12-09T17:50:19+00:00",
+      "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook."
+    },
+    {
+      "fingerprint": "47e57cf2fa412081e103ab21f7926961bad45898a0f2b1ac54c6eb29839fd140",
+      "source": "TechCrunch AI",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
+      "publishedAt": "2026-12-09T17:47:47+00:00",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
+    },
+    {
+      "fingerprint": "36309295c96c379f488d0502f7ad39450059d83dbabe9e33648098b3ba1f7ed8",
+      "source": "Hugging Face",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "publishedAt": "2026-12-09T17:04:49+00:00",
+      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
+    },
+    {
+      "fingerprint": "9e4322d65950536c9be21634b462123144f42f1ae8b664058a5a5afd9e71570e",
+      "source": "Google DeepMind",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "publishedAt": "2026-12-09T17:00:00+00:00",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+    },
+    {
+      "fingerprint": "4bee9c046b4d7a2cd29462bf1c8b888fbdc571dbd062f565e64b895529026657",
+      "source": "TechCrunch AI",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+      "publishedAt": "2026-12-09T17:00:00+00:00",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
+    },
+    {
+      "fingerprint": "a36a5f64888f13d18e30c90b02c126d1a8721f3ed0e333cfb0f3c76e514c7b8b",
+      "source": "TechCrunch AI",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
+      "publishedAt": "2026-12-09T16:30:00+00:00",
+      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
+    },
+    {
+      "fingerprint": "9e7aeea1e25fa903abc8b3207646603de2f4cc9cdb96187556ac9291960b0c9d",
+      "source": "OpenAI",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "publishedAt": "2026-12-09T16:00:00+00:00",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+    },
+    {
+      "fingerprint": "fc9a00c00936dcef3ac27059761dd64496776587d26f8df6e515d940e263a2f0",
+      "source": "TechCrunch AI",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+      "publishedAt": "2026-12-09T15:25:26+00:00",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
+    },
+    {
+      "fingerprint": "cc8a9d8acb2ca6632bc5c92608f91c1c1677ce8e3c246ecc7ee49040cc7203e1",
+      "source": "TechCrunch AI",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
+      "publishedAt": "2026-12-09T14:30:00+00:00",
+      "summary": "Google has launched its own breed of cute little AI helpers."
+    },
+    {
+      "fingerprint": "9a5d1d3241ec309f7ac02d8f60a44b9c79a4230a841b439a6e8e7757cc7dae05",
+      "source": "TechCrunch AI",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
+      "publishedAt": "2026-12-09T14:00:00+00:00",
+      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy."
+    },
+    {
+      "fingerprint": "70dae6b70cef6815de62ff66ff2aef1b7a9f25dfb8ca32a65da505c43c966a96",
+      "source": "TechCrunch AI",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
+      "publishedAt": "2026-12-09T12:00:00+00:00",
+      "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could b..."
+    },
+    {
+      "fingerprint": "f74cbb24e511d7dacd9cf4e6b104f2e97da293d9d95a38f3ae4361bf64c2436e",
+      "source": "Hugging Face",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "link": "https://huggingface.co/blog/recall-eval",
+      "publishedAt": "2026-12-09T00:00:00+00:00",
+      "summary": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
+    }
+  ]
+}
