@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T20:24:36.435149+00:00",
+  "sources": [
+    "Google DeepMind",
+    "Hugging Face",
+    "OpenAI",
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "a524458529e4c0f70d19ae3122be5f0c0ccb19c6e7bd4f26cf7dfcc21c90da11",
+      "source": "Hugging Face",
+      "title": "The Open Data Behind Nemotron Models",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "publishedAt": "2026-12-10T19:15:09+00:00",
+      "summary": "The Open Data Behind Nemotron Models"
+    },
+    {
+      "fingerprint": "fbd7991ac7a56112717890ac888245107e83007990376187d585097f15c19196",
+      "source": "TechCrunch AI",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+      "publishedAt": "2026-12-10T18:49:39+00:00",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+    },
+    {
+      "fingerprint": "fa31e4cc2df0109b891d41935287835dd9d43b60f04bcbad841b9f612ca9fe89",
+      "source": "Google DeepMind",
+      "title": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+    },
+    {
+      "fingerprint": "c42517a17e445c5806ad0371bbcebdf0a5d17b45c36898011f8103565cc0c64b",
+      "source": "Google DeepMind",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+    },
+    {
+      "fingerprint": "ca8c9be4c88abe54b7e971b538b3626cf0f27cca524afd85bc325bde8c0ba831",
+      "source": "Google DeepMind",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+    },
+    {
+      "fingerprint": "4a7a22058d52787b7a7f3f7e43ca004033351ff6246b552b1b819d102d7e75e0",
+      "source": "TechCrunch AI",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
+      "publishedAt": "2026-12-10T16:39:55+00:00",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
+    },
+    {
+      "fingerprint": "5112f2faa6f0fb2084295089efb197e0a9b70e63d1a9ea22a8ec8c3190bd0d8c",
+      "source": "Google DeepMind",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+      "publishedAt": "2026-12-10T16:00:00+00:00",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
+    },
+    {
+      "fingerprint": "902246fe1224f0f5de0886c14991589afbe8b37596e4835f2dee0bf3ff07dd32",
+      "source": "TechCrunch AI",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
+      "publishedAt": "2026-12-10T16:00:00+00:00",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
+    },
+    {
+      "fingerprint": "a9ae74249b8289094bee4c6c681535c07288095a8185b3c84769b51647dafae6",
+      "source": "TechCrunch AI",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
+      "publishedAt": "2026-12-10T15:20:13+00:00",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
+    },
+    {
+      "fingerprint": "e340682fd532281854466c5989e6e319c601223e950b4e3bf2af6573b78fbd96",
+      "source": "Hugging Face",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "publishedAt": "2026-12-10T15:05:52+00:00",
+      "summary": "Training the next Olmo with Google Cloud TPUs"
+    },
+    {
+      "fingerprint": "95fa259299daf6df9989585ec72157a870cee0c90f46a5f398d416e4356eb525",
+      "source": "OpenAI",
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "publishedAt": "2026-12-10T15:00:00+00:00",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+    },
+    {
+      "fingerprint": "fe4b052fdd2dda7bde656ece586493d9af15e4f41a1f41abddc26784e3c1480b",
+      "source": "TechCrunch AI",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
+      "publishedAt": "2026-12-10T14:58:02+00:00",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T18:33:35.761776+00:00",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T20:24:36.435149+00:00",
   "sources": [
     "Google DeepMind",
     "Hugging Face",
@@ -9,100 +9,100 @@
   ],
   "items": [
     {
-      "fingerprint": "c7d4f148f4e364630b897eb198642f388a05c59c566a0e2b0f970d3b12648519",
-      "source": "TechCrunch AI",
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
-      "publishedAt": "2026-12-09T17:50:19+00:00",
-      "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook."
-    },
-    {
-      "fingerprint": "47e57cf2fa412081e103ab21f7926961bad45898a0f2b1ac54c6eb29839fd140",
-      "source": "TechCrunch AI",
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
-      "publishedAt": "2026-12-09T17:47:47+00:00",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
-    },
-    {
-      "fingerprint": "36309295c96c379f488d0502f7ad39450059d83dbabe9e33648098b3ba1f7ed8",
+      "fingerprint": "a524458529e4c0f70d19ae3122be5f0c0ccb19c6e7bd4f26cf7dfcc21c90da11",
       "source": "Hugging Face",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "publishedAt": "2026-12-09T17:04:49+00:00",
-      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
+      "title": "The Open Data Behind Nemotron Models",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "publishedAt": "2026-12-10T19:15:09+00:00",
+      "summary": "The Open Data Behind Nemotron Models"
     },
     {
-      "fingerprint": "9e4322d65950536c9be21634b462123144f42f1ae8b664058a5a5afd9e71570e",
+      "fingerprint": "fbd7991ac7a56112717890ac888245107e83007990376187d585097f15c19196",
+      "source": "TechCrunch AI",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+      "publishedAt": "2026-12-10T18:49:39+00:00",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+    },
+    {
+      "fingerprint": "fa31e4cc2df0109b891d41935287835dd9d43b60f04bcbad841b9f612ca9fe89",
       "source": "Google DeepMind",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-      "publishedAt": "2026-12-09T17:00:00+00:00",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+      "title": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
     },
     {
-      "fingerprint": "4bee9c046b4d7a2cd29462bf1c8b888fbdc571dbd062f565e64b895529026657",
+      "fingerprint": "c42517a17e445c5806ad0371bbcebdf0a5d17b45c36898011f8103565cc0c64b",
+      "source": "Google DeepMind",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+    },
+    {
+      "fingerprint": "ca8c9be4c88abe54b7e971b538b3626cf0f27cca524afd85bc325bde8c0ba831",
+      "source": "Google DeepMind",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+    },
+    {
+      "fingerprint": "4a7a22058d52787b7a7f3f7e43ca004033351ff6246b552b1b819d102d7e75e0",
       "source": "TechCrunch AI",
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
-      "publishedAt": "2026-12-09T17:00:00+00:00",
-      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
+      "publishedAt": "2026-12-10T16:39:55+00:00",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
     },
     {
-      "fingerprint": "a36a5f64888f13d18e30c90b02c126d1a8721f3ed0e333cfb0f3c76e514c7b8b",
+      "fingerprint": "5112f2faa6f0fb2084295089efb197e0a9b70e63d1a9ea22a8ec8c3190bd0d8c",
+      "source": "Google DeepMind",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+      "publishedAt": "2026-12-10T16:00:00+00:00",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
+    },
+    {
+      "fingerprint": "902246fe1224f0f5de0886c14991589afbe8b37596e4835f2dee0bf3ff07dd32",
       "source": "TechCrunch AI",
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
-      "publishedAt": "2026-12-09T16:30:00+00:00",
-      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
+      "publishedAt": "2026-12-10T16:00:00+00:00",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
     },
     {
-      "fingerprint": "9e7aeea1e25fa903abc8b3207646603de2f4cc9cdb96187556ac9291960b0c9d",
-      "source": "OpenAI",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "publishedAt": "2026-12-09T16:00:00+00:00",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
-    },
-    {
-      "fingerprint": "fc9a00c00936dcef3ac27059761dd64496776587d26f8df6e515d940e263a2f0",
+      "fingerprint": "a9ae74249b8289094bee4c6c681535c07288095a8185b3c84769b51647dafae6",
       "source": "TechCrunch AI",
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
-      "publishedAt": "2026-12-09T15:25:26+00:00",
-      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
+      "publishedAt": "2026-12-10T15:20:13+00:00",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
     },
     {
-      "fingerprint": "cc8a9d8acb2ca6632bc5c92608f91c1c1677ce8e3c246ecc7ee49040cc7203e1",
-      "source": "TechCrunch AI",
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
-      "publishedAt": "2026-12-09T14:30:00+00:00",
-      "summary": "Google has launched its own breed of cute little AI helpers."
-    },
-    {
-      "fingerprint": "9a5d1d3241ec309f7ac02d8f60a44b9c79a4230a841b439a6e8e7757cc7dae05",
-      "source": "TechCrunch AI",
-      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-      "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
-      "publishedAt": "2026-12-09T14:00:00+00:00",
-      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy."
-    },
-    {
-      "fingerprint": "70dae6b70cef6815de62ff66ff2aef1b7a9f25dfb8ca32a65da505c43c966a96",
-      "source": "TechCrunch AI",
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
-      "publishedAt": "2026-12-09T12:00:00+00:00",
-      "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could b..."
-    },
-    {
-      "fingerprint": "f74cbb24e511d7dacd9cf4e6b104f2e97da293d9d95a38f3ae4361bf64c2436e",
+      "fingerprint": "e340682fd532281854466c5989e6e319c601223e950b4e3bf2af6573b78fbd96",
       "source": "Hugging Face",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "link": "https://huggingface.co/blog/recall-eval",
-      "publishedAt": "2026-12-09T00:00:00+00:00",
-      "summary": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "publishedAt": "2026-12-10T15:05:52+00:00",
+      "summary": "Training the next Olmo with Google Cloud TPUs"
+    },
+    {
+      "fingerprint": "95fa259299daf6df9989585ec72157a870cee0c90f46a5f398d416e4356eb525",
+      "source": "OpenAI",
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "publishedAt": "2026-12-10T15:00:00+00:00",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+    },
+    {
+      "fingerprint": "fe4b052fdd2dda7bde656ece586493d9af15e4f41a1f41abddc26784e3c1480b",
+      "source": "TechCrunch AI",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
+      "publishedAt": "2026-12-10T14:58:02+00:00",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
     }
   ]
 }
