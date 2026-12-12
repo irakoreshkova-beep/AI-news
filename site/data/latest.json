@@ -1,12 +1,35 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-11T21:32:24.241158+00:00",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-12T20:15:38.487714+00:00",
   "sources": [
-    "Hugging Face",
     "OpenAI",
     "TechCrunch AI"
   ],
   "items": [
+    {
+      "fingerprint": "23252bca03ba1bc2825137585f48e129c28b115d764e8bf7317ebe83cb3b36f5",
+      "source": "TechCrunch AI",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "publishedAt": "2026-12-12T18:00:00+00:00",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+    },
+    {
+      "fingerprint": "9209f151f7d676be6a0c2175b0d9af05c085220c5aff0973dffca636f0871e05",
+      "source": "TechCrunch AI",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "publishedAt": "2026-12-12T17:27:55+00:00",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November."
+    },
+    {
+      "fingerprint": "876d0a8f603fc626192daacea0eec581cc0785afbe3278ae849bb4deef033926",
+      "source": "TechCrunch AI",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "publishedAt": "2026-12-12T00:11:21+00:00",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+    },
     {
       "fingerprint": "ac365b65bb181b7eabe69e70b1abc1dd2488e05d3000513246b1d6e30bb3efe5",
       "source": "TechCrunch AI",
@@ -45,63 +68,7 @@
       "title": "Jensen Huang had another bad day in Congress",
       "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
       "publishedAt": "2026-12-11T15:59:27+00:00",
-      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
-    },
-    {
-      "fingerprint": "18353d6137e4edb08a936cdb4d9b3b9b98d90f243aa716cad7ca09de14d97135",
-      "source": "TechCrunch AI",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-      "publishedAt": "2026-12-11T07:41:20+00:00",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
-    },
-    {
-      "fingerprint": "6a0128a8bbb7c883a7ee8fe9b2fcbb183dc89a8f108f6bd0cfbeb93fc0db79ac",
-      "source": "TechCrunch AI",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
-      "publishedAt": "2026-12-11T00:55:42+00:00",
-      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
-    },
-    {
-      "fingerprint": "351adbf8fbc8989902150bcef62e8a68a6cf617fff11ac58adbdb8681bfbb252",
-      "source": "OpenAI",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "publishedAt": "2026-12-11T00:00:00+00:00",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
-    },
-    {
-      "fingerprint": "9fc728739b99bd94aea2fd3992ce8cb30fa0dc6121315c3394e79d5542f94b82",
-      "source": "Hugging Face",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "link": "https://huggingface.co/blog/training-swarms-part-2",
-      "publishedAt": "2026-12-11T00:00:00+00:00",
-      "summary": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
-    },
-    {
-      "fingerprint": "3aac3ee9bc76be3a0e0b04eced23eb117b65b293915d172330b6635cb392aa87",
-      "source": "Hugging Face",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "link": "https://huggingface.co/blog/hf-s3ream",
-      "publishedAt": "2026-12-11T00:00:00+00:00",
-      "summary": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
-    },
-    {
-      "fingerprint": "e8296b0e120ec0fad1faec457804aaf33bddfa85b433a801dda60a05710d4ee9",
-      "source": "TechCrunch AI",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
-      "publishedAt": "2026-12-10T21:20:03+00:00",
-      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month."
-    },
-    {
-      "fingerprint": "8f7577c72d54e4ded5c3f2766325f7acbf73cb26820977938a19da559517ebce",
-      "source": "TechCrunch AI",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
-      "publishedAt": "2026-12-10T21:14:59+00:00",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
     }
   ]
 }

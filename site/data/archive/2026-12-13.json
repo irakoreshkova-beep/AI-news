@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-12T20:15:38.487714+00:00",
+  "sources": [
+    "OpenAI",
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "23252bca03ba1bc2825137585f48e129c28b115d764e8bf7317ebe83cb3b36f5",
+      "source": "TechCrunch AI",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "publishedAt": "2026-12-12T18:00:00+00:00",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+    },
+    {
+      "fingerprint": "9209f151f7d676be6a0c2175b0d9af05c085220c5aff0973dffca636f0871e05",
+      "source": "TechCrunch AI",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "publishedAt": "2026-12-12T17:27:55+00:00",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November."
+    },
+    {
+      "fingerprint": "876d0a8f603fc626192daacea0eec581cc0785afbe3278ae849bb4deef033926",
+      "source": "TechCrunch AI",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "publishedAt": "2026-12-12T00:11:21+00:00",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+    },
+    {
+      "fingerprint": "ac365b65bb181b7eabe69e70b1abc1dd2488e05d3000513246b1d6e30bb3efe5",
+      "source": "TechCrunch AI",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+      "publishedAt": "2026-12-11T20:57:05+00:00",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+    },
+    {
+      "fingerprint": "7714880fa5af27c3d8007f94a9594c960aec53c773586245e583964e0dde0b6b",
+      "source": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publishedAt": "2026-12-11T19:00:00+00:00",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+      "fingerprint": "a10186872dd453c0551f1b8a52a8fcd7570b98914192217584448542f54b8b3b",
+      "source": "TechCrunch AI",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+      "publishedAt": "2026-12-11T16:10:27+00:00",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+    },
+    {
+      "fingerprint": "6be06d9973a139731254c60b08f19c5a7ac572f7f8c8b323cc3569d614f7d558",
+      "source": "TechCrunch AI",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "publishedAt": "2026-12-11T16:05:06+00:00",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
+    },
+    {
+      "fingerprint": "418cd5ecd54e77f6a1846bbfda8c9afae4e2709802ab681f8a9d2dbb20bfceda",
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang had another bad day in Congress",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
+      "publishedAt": "2026-12-11T15:59:27+00:00",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
+    }
+  ]
+}
