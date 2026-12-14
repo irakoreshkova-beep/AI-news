@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T21:48:40.138255+00:00",
+  "sources": [
+    "OpenAI",
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "54a3512cc36743f2da3855c78ba2ba4a49099c1c413f8b457703c2d8f207fe1a",
+      "source": "TechCrunch AI",
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+      "publishedAt": "2026-12-14T20:41:52+00:00",
+      "summary": "Perplexity's pivot to enterprise AI is working."
+    },
+    {
+      "fingerprint": "d99f3a435665ea877b630167ac44193aa5a11d65e5845c4171b95f1c47dfbffd",
+      "source": "OpenAI",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "publishedAt": "2026-12-14T20:00:00+00:00",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+    },
+    {
+      "fingerprint": "5cfa6d313e3347156e4a57b01fed6b78b2b83c02a28406ff1981a2ed7f85ee67",
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+      "publishedAt": "2026-12-14T19:38:11+00:00",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+    },
+    {
+      "fingerprint": "297bde9c73050c5b575f31d41bdbcd817f2af83ff819d87bc82673e58167811d",
+      "source": "TechCrunch AI",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
+      "publishedAt": "2026-12-14T19:32:28+00:00",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+    },
+    {
+      "fingerprint": "c0356abcb09a79373b56a27309e4fa24a318b84e55d84f4d3718530beb918afb",
+      "source": "OpenAI",
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "publishedAt": "2026-12-14T18:00:00+00:00",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    {
+      "fingerprint": "cbe9233105a8706379bdfd4ca3f93c218334b2b79bcf9cef8ed2933c1aed1516",
+      "source": "TechCrunch AI",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+      "publishedAt": "2026-12-14T17:00:00+00:00",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+    },
+    {
+      "fingerprint": "e673e0e044836fac4327d005212f1c4e12cd6fb1254c4d05b4ccc8a543cb1152",
+      "source": "OpenAI",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+    },
+    {
+      "fingerprint": "f9e4bc2e2fd044f622ecf8181512cfdf2cec1298f7b812fc365c4c0ee48229a4",
+      "source": "TechCrunch AI",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "publishedAt": "2026-12-13T21:51:05+00:00",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+    },
+    {
+      "fingerprint": "f8e91225d7bd1b4ccdbb28ecae3d3c91c3ab2f2086189da4c9d41442568ae068",
+      "source": "TechCrunch AI",
+      "title": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "publishedAt": "2026-12-13T19:33:17+00:00",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    },
+    {
+      "fingerprint": "b4eacc7184b02338289e1211b30395f326b1612aee9f813e6fc2e557e5927d4a",
+      "source": "TechCrunch AI",
+      "title": "There’s more to the AI viking slop that’s circulating on the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet",
+      "publishedAt": "2026-12-13T16:00:00+00:00",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+    }
+  ]
+}
