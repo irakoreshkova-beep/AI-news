@@ -1,90 +1,108 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-14T21:48:40.138255+00:00",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T00:49:24.341838+00:00",
   "sources": [
+    "Google DeepMind",
+    "Hugging Face",
     "OpenAI",
     "TechCrunch AI"
   ],
   "items": [
     {
-      "fingerprint": "54a3512cc36743f2da3855c78ba2ba4a49099c1c413f8b457703c2d8f207fe1a",
+      "fingerprint": "eabf641ed14c7f2d9d819159378d157cbf6fb0841811008b22e70933fa5cd055",
       "source": "TechCrunch AI",
-      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
-      "publishedAt": "2026-12-14T20:41:52+00:00",
-      "summary": "Perplexity's pivot to enterprise AI is working."
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+      "publishedAt": "2026-12-15T23:48:41+00:00",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
     },
     {
-      "fingerprint": "d99f3a435665ea877b630167ac44193aa5a11d65e5845c4171b95f1c47dfbffd",
+      "fingerprint": "5e969c74027810ea6f05d9537103f9d2b997229a991768074ea21465e2fea297",
+      "source": "TechCrunch AI",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+      "publishedAt": "2026-12-15T23:35:00+00:00",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+    },
+    {
+      "fingerprint": "2344cf6cd84b544f0e90fe96168bbb155bf0a38a9d213fc60c66df0316499a9a",
+      "source": "TechCrunch AI",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+      "publishedAt": "2026-12-15T21:34:10+00:00",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+    },
+    {
+      "fingerprint": "4d637fa4e798fec2aa256ba8e07660812b2f92f8039a3d3ab98de012de7b1a7a",
+      "source": "TechCrunch AI",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+      "publishedAt": "2026-12-15T20:49:47+00:00",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session."
+    },
+    {
+      "fingerprint": "32d8f9d97f947de4674ddf67d14b283e62d1065b9d21987f80d156f62cc20e3e",
+      "source": "TechCrunch AI",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
+      "publishedAt": "2026-12-15T20:28:45+00:00",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
+    },
+    {
+      "fingerprint": "879bcf66ca128cb9a9442a6f0d2a55a4e759a77be4a1e11c4211426cdf30a466",
+      "source": "TechCrunch AI",
+      "title": "AI agents are running into a busywork problem",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
+      "publishedAt": "2026-12-15T19:48:51+00:00",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
+    },
+    {
+      "fingerprint": "2ac9adfa513cb1ae6f653f49141da30858133a69af529f7d502a451ff85665e0",
+      "source": "Hugging Face",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "publishedAt": "2026-12-15T18:00:53+00:00",
+      "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+    },
+    {
+      "fingerprint": "c2fc23bbd8a625d347a6b57cf8ae2b6337b631aac110c5118ee42ce55d08ec03",
       "source": "OpenAI",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "publishedAt": "2026-12-14T20:00:00+00:00",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "publishedAt": "2026-12-15T18:00:00+00:00",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
     },
     {
-      "fingerprint": "5cfa6d313e3347156e4a57b01fed6b78b2b83c02a28406ff1981a2ed7f85ee67",
-      "source": "TechCrunch AI",
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
-      "publishedAt": "2026-12-14T19:38:11+00:00",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
-    },
-    {
-      "fingerprint": "297bde9c73050c5b575f31d41bdbcd817f2af83ff819d87bc82673e58167811d",
-      "source": "TechCrunch AI",
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
-      "publishedAt": "2026-12-14T19:32:28+00:00",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
-    },
-    {
-      "fingerprint": "c0356abcb09a79373b56a27309e4fa24a318b84e55d84f4d3718530beb918afb",
+      "fingerprint": "e3905a73e6ec90dade19e21d6ca238ca85ab18e5fc460130e96db737872a41f3",
       "source": "OpenAI",
-      "title": "Meet Skydive",
-      "link": "https://openai.com/index/meet-skydive",
-      "publishedAt": "2026-12-14T18:00:00+00:00",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAt": "2026-12-15T18:00:00+00:00",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
     },
     {
-      "fingerprint": "cbe9233105a8706379bdfd4ca3f93c218334b2b79bcf9cef8ed2933c1aed1516",
-      "source": "TechCrunch AI",
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
-      "publishedAt": "2026-12-14T17:00:00+00:00",
-      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+      "fingerprint": "0326d9bbcb09aa1d42a82cec9f35bcba9fde23c46e838fd01c1e6052fcc28b59",
+      "source": "Google DeepMind",
+      "title": "A more helpful creative agent in Google Flow",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "publishedAt": "2026-12-15T18:00:00+00:00",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
     },
     {
-      "fingerprint": "e673e0e044836fac4327d005212f1c4e12cd6fb1254c4d05b4ccc8a543cb1152",
-      "source": "OpenAI",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "publishedAt": "2026-12-14T00:00:00+00:00",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+      "fingerprint": "2c97dae4f2acf77fb665133f5a87ae822fb95f28db0088f167192533bc9a9c82",
+      "source": "Google DeepMind",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "publishedAt": "2026-12-15T17:30:00+00:00",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
     },
     {
-      "fingerprint": "f9e4bc2e2fd044f622ecf8181512cfdf2cec1298f7b812fc365c4c0ee48229a4",
-      "source": "TechCrunch AI",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-      "publishedAt": "2026-12-13T21:51:05+00:00",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
-    },
-    {
-      "fingerprint": "f8e91225d7bd1b4ccdbb28ecae3d3c91c3ab2f2086189da4c9d41442568ae068",
-      "source": "TechCrunch AI",
-      "title": "Claude users’ biggest request is AI safety",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "publishedAt": "2026-12-13T19:33:17+00:00",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
-    },
-    {
-      "fingerprint": "b4eacc7184b02338289e1211b30395f326b1612aee9f813e6fc2e557e5927d4a",
-      "source": "TechCrunch AI",
-      "title": "There’s more to the AI viking slop that’s circulating on the internet",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet",
-      "publishedAt": "2026-12-13T16:00:00+00:00",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+      "fingerprint": "876bd2f5873991e70bc662493637904c47eb98f54ea0519f01abad3800304a6a",
+      "source": "Hugging Face",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "publishedAt": "2026-12-15T15:47:52+00:00",
+      "summary": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
     }
   ]
 }

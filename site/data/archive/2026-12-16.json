@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T00:49:24.341838+00:00",
+  "sources": [
+    "Google DeepMind",
+    "Hugging Face",
+    "OpenAI",
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "eabf641ed14c7f2d9d819159378d157cbf6fb0841811008b22e70933fa5cd055",
+      "source": "TechCrunch AI",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+      "publishedAt": "2026-12-15T23:48:41+00:00",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+    },
+    {
+      "fingerprint": "5e969c74027810ea6f05d9537103f9d2b997229a991768074ea21465e2fea297",
+      "source": "TechCrunch AI",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+      "publishedAt": "2026-12-15T23:35:00+00:00",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+    },
+    {
+      "fingerprint": "2344cf6cd84b544f0e90fe96168bbb155bf0a38a9d213fc60c66df0316499a9a",
+      "source": "TechCrunch AI",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+      "publishedAt": "2026-12-15T21:34:10+00:00",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+    },
+    {
+      "fingerprint": "4d637fa4e798fec2aa256ba8e07660812b2f92f8039a3d3ab98de012de7b1a7a",
+      "source": "TechCrunch AI",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+      "publishedAt": "2026-12-15T20:49:47+00:00",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session."
+    },
+    {
+      "fingerprint": "32d8f9d97f947de4674ddf67d14b283e62d1065b9d21987f80d156f62cc20e3e",
+      "source": "TechCrunch AI",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
+      "publishedAt": "2026-12-15T20:28:45+00:00",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
+    },
+    {
+      "fingerprint": "879bcf66ca128cb9a9442a6f0d2a55a4e759a77be4a1e11c4211426cdf30a466",
+      "source": "TechCrunch AI",
+      "title": "AI agents are running into a busywork problem",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
+      "publishedAt": "2026-12-15T19:48:51+00:00",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
+    },
+    {
+      "fingerprint": "2ac9adfa513cb1ae6f653f49141da30858133a69af529f7d502a451ff85665e0",
+      "source": "Hugging Face",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "publishedAt": "2026-12-15T18:00:53+00:00",
+      "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+    },
+    {
+      "fingerprint": "c2fc23bbd8a625d347a6b57cf8ae2b6337b631aac110c5118ee42ce55d08ec03",
+      "source": "OpenAI",
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "publishedAt": "2026-12-15T18:00:00+00:00",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+    },
+    {
+      "fingerprint": "e3905a73e6ec90dade19e21d6ca238ca85ab18e5fc460130e96db737872a41f3",
+      "source": "OpenAI",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAt": "2026-12-15T18:00:00+00:00",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+    },
+    {
+      "fingerprint": "0326d9bbcb09aa1d42a82cec9f35bcba9fde23c46e838fd01c1e6052fcc28b59",
+      "source": "Google DeepMind",
+      "title": "A more helpful creative agent in Google Flow",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "publishedAt": "2026-12-15T18:00:00+00:00",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
+    },
+    {
+      "fingerprint": "2c97dae4f2acf77fb665133f5a87ae822fb95f28db0088f167192533bc9a9c82",
+      "source": "Google DeepMind",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "publishedAt": "2026-12-15T17:30:00+00:00",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
+    },
+    {
+      "fingerprint": "876bd2f5873991e70bc662493637904c47eb98f54ea0519f01abad3800304a6a",
+      "source": "Hugging Face",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "publishedAt": "2026-12-15T15:47:52+00:00",
+      "summary": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+    }
+  ]
+}
