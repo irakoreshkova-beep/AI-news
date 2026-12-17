@@ -1,107 +1,107 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T15:41:48.669242+00:00",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T11:19:28.773805+00:00",
   "sources": [
-    "Hugging Face",
+    "Google DeepMind",
     "OpenAI",
     "TechCrunch AI"
   ],
   "items": [
     {
-      "fingerprint": "42db90646a68d0c5119f43615eebb1f44b2caf0cd40826278589d3f32064747f",
+      "fingerprint": "5161d92aec604f1d3fee68f142755c31d06833f600cb333ba66bc65e0af2af45",
       "source": "TechCrunch AI",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement",
-      "publishedAt": "2026-12-16T15:34:04+00:00",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+      "publishedAt": "2026-12-17T04:53:24+00:00",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
     },
     {
-      "fingerprint": "3236979d884e5dbf2e2751fc4da69cb60efe9de54de5217e48d3e33be358fb5f",
+      "fingerprint": "af6a9f3dc876b8c7ebf8890ad6543237dcbade643e214d2b33a428ddb2ada217",
       "source": "TechCrunch AI",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
-      "publishedAt": "2026-12-16T14:00:00+00:00",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+      "publishedAt": "2026-12-17T01:09:22+00:00",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
     },
     {
-      "fingerprint": "87ff02ce2072df34226bc3c1db30201bc69234b82098bc16d3fe96e5481bc149",
+      "fingerprint": "66a0dbe4a8bc6a3bf8857e0c5bffa25aab68206f9a67d73dbdb9feb736e7641a",
       "source": "TechCrunch AI",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
-      "publishedAt": "2026-12-16T03:42:00+00:00",
-      "summary": "Muse app will be available only on iOS in India at launch"
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+      "publishedAt": "2026-12-17T00:21:58+00:00",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practi..."
     },
     {
-      "fingerprint": "0e6f9b89247fb75684682ff85f8a4115b1616b0323ee66ae74b61f309316e7c1",
+      "fingerprint": "b0606a41701fe32f8203a09faeb67857b82599eb55dbd6655815c6bb2c8b64fd",
       "source": "OpenAI",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "publishedAt": "2026-12-16T00:00:00+00:00",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
     },
     {
-      "fingerprint": "319adeef181d01d85980d1f243513985dbabe0eceffeff5e86193ffdc21739de",
-      "source": "Hugging Face",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "link": "https://huggingface.co/blog/tokenizers-v1-release",
-      "publishedAt": "2026-12-16T00:00:00+00:00",
-      "summary": "tokenizers v1.0.0: Faster. Correct. Everywhere."
-    },
-    {
-      "fingerprint": "eabf641ed14c7f2d9d819159378d157cbf6fb0841811008b22e70933fa5cd055",
+      "fingerprint": "81a380eeebecef0e437a49922b967c370f00b39d837602ed40089761aaf4e6f2",
       "source": "TechCrunch AI",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
-      "publishedAt": "2026-12-15T23:48:41+00:00",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+      "publishedAt": "2026-12-16T22:01:11+00:00",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
     },
     {
-      "fingerprint": "5e969c74027810ea6f05d9537103f9d2b997229a991768074ea21465e2fea297",
+      "fingerprint": "aec7d61bfde86627170cba88fffb47611a65087c315ca3ca04dee22378129798",
       "source": "TechCrunch AI",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
-      "publishedAt": "2026-12-15T23:35:00+00:00",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+      "publishedAt": "2026-12-16T20:48:54+00:00",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
     },
     {
-      "fingerprint": "2344cf6cd84b544f0e90fe96168bbb155bf0a38a9d213fc60c66df0316499a9a",
+      "fingerprint": "4ab2b5bf071ae1c5d6682c2e88100fdc0e81d57983c8f2bb6816b8d6975f3dae",
       "source": "TechCrunch AI",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
-      "publishedAt": "2026-12-15T21:34:10+00:00",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+      "publishedAt": "2026-12-16T20:40:00+00:00",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
     },
     {
-      "fingerprint": "4d637fa4e798fec2aa256ba8e07660812b2f92f8039a3d3ab98de012de7b1a7a",
+      "fingerprint": "18cd1ab8906d324b3a9868627dc0d425f3409e53a83413d444b39c011bc3cedc",
       "source": "TechCrunch AI",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
-      "publishedAt": "2026-12-15T20:49:47+00:00",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+      "publishedAt": "2026-12-16T20:38:07+00:00",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
     },
     {
-      "fingerprint": "32d8f9d97f947de4674ddf67d14b283e62d1065b9d21987f80d156f62cc20e3e",
+      "fingerprint": "87d5e403490639d539db81d557bab9d304b94617d38a45fa58ece0e5b00eb7e2",
       "source": "TechCrunch AI",
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
-      "publishedAt": "2026-12-15T20:28:45+00:00",
-      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+      "publishedAt": "2026-12-16T19:13:34+00:00",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
     },
     {
-      "fingerprint": "879bcf66ca128cb9a9442a6f0d2a55a4e759a77be4a1e11c4211426cdf30a466",
+      "fingerprint": "6122653c39ef9ed9c3fb83a0dac2ed5d891e911b278b8e63a436e5b9e3fd421f",
       "source": "TechCrunch AI",
-      "title": "AI agents are running into a busywork problem",
-      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
-      "publishedAt": "2026-12-15T19:48:51+00:00",
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+      "publishedAt": "2026-12-16T18:00:00+00:00",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
     },
     {
-      "fingerprint": "2ac9adfa513cb1ae6f653f49141da30858133a69af529f7d502a451ff85665e0",
-      "source": "Hugging Face",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "publishedAt": "2026-12-15T18:00:53+00:00",
-      "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+      "fingerprint": "0e5ac20d1670acd6ea69181aa9d3fdfc65d6bbc67a14bfce7f8908910c8da7db",
+      "source": "TechCrunch AI",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+      "publishedAt": "2026-12-16T17:39:53+00:00",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+    },
+    {
+      "fingerprint": "b4138a6c5f054c46dbf1c77c73bfd836927acecaaf8b16df8fac758b388166ab",
+      "source": "Google DeepMind",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "publishedAt": "2026-12-16T16:00:00+00:00",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
     }
   ]
 }
