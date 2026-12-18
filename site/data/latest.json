@@ -1,107 +1,106 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T11:19:28.773805+00:00",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T10:52:00.911751+00:00",
   "sources": [
-    "Google DeepMind",
-    "OpenAI",
+    "Hugging Face",
     "TechCrunch AI"
   ],
   "items": [
     {
-      "fingerprint": "5161d92aec604f1d3fee68f142755c31d06833f600cb333ba66bc65e0af2af45",
+      "fingerprint": "d1f5bc6f629cddd1ef7339bef18e8c5665d65268884b7e94b69d445e6eaa3148",
+      "source": "Hugging Face",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "publishedAt": "2026-12-18T05:00:13+00:00",
+      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+    },
+    {
+      "fingerprint": "d50b0382a661235b7ed528daa98a93c51cae05e1fd25d6be0e0955a4b92ee972",
       "source": "TechCrunch AI",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
-      "publishedAt": "2026-12-17T04:53:24+00:00",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "publishedAt": "2026-12-18T01:32:25+00:00",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
     },
     {
-      "fingerprint": "af6a9f3dc876b8c7ebf8890ad6543237dcbade643e214d2b33a428ddb2ada217",
+      "fingerprint": "d843a47bf64d884495e23c5a1f2ba2da4d4551812d182887f2a00773910b62cb",
       "source": "TechCrunch AI",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
-      "publishedAt": "2026-12-17T01:09:22+00:00",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "publishedAt": "2026-12-18T01:02:00+00:00",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
     },
     {
-      "fingerprint": "66a0dbe4a8bc6a3bf8857e0c5bffa25aab68206f9a67d73dbdb9feb736e7641a",
+      "fingerprint": "69a48b5ccc87888ce4baa9cdd73c12c5bcad07776dbc059f295df40d92c2a1e3",
       "source": "TechCrunch AI",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-      "publishedAt": "2026-12-17T00:21:58+00:00",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practi..."
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "publishedAt": "2026-12-17T22:16:36+00:00",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
     },
     {
-      "fingerprint": "b0606a41701fe32f8203a09faeb67857b82599eb55dbd6655815c6bb2c8b64fd",
-      "source": "OpenAI",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
-    },
-    {
-      "fingerprint": "81a380eeebecef0e437a49922b967c370f00b39d837602ed40089761aaf4e6f2",
+      "fingerprint": "1a0442afa7053cc52ce665dd99182e93fa1addccf53e50db347ca8e5e71a1f04",
       "source": "TechCrunch AI",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-      "publishedAt": "2026-12-16T22:01:11+00:00",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "publishedAt": "2026-12-17T20:58:38+00:00",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
     },
     {
-      "fingerprint": "aec7d61bfde86627170cba88fffb47611a65087c315ca3ca04dee22378129798",
+      "fingerprint": "abef2e192d036ec4911d01cbd4430848b28046a29849acfec016882b5d05473c",
       "source": "TechCrunch AI",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
-      "publishedAt": "2026-12-16T20:48:54+00:00",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "publishedAt": "2026-12-17T20:52:29+00:00",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
     },
     {
-      "fingerprint": "4ab2b5bf071ae1c5d6682c2e88100fdc0e81d57983c8f2bb6816b8d6975f3dae",
+      "fingerprint": "8989c2b25370d583e0f58410ee0ec6ffd40743400a9b574e330c6b5fba8c6d89",
       "source": "TechCrunch AI",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
-      "publishedAt": "2026-12-16T20:40:00+00:00",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+      "publishedAt": "2026-12-17T19:55:41+00:00",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
     },
     {
-      "fingerprint": "18cd1ab8906d324b3a9868627dc0d425f3409e53a83413d444b39c011bc3cedc",
+      "fingerprint": "fb8d1b635164cde7c50f34f57f5c47472f027223385fbd3c836569761aad6dce",
       "source": "TechCrunch AI",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
-      "publishedAt": "2026-12-16T20:38:07+00:00",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+      "publishedAt": "2026-12-17T19:30:32+00:00",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes t..."
     },
     {
-      "fingerprint": "87d5e403490639d539db81d557bab9d304b94617d38a45fa58ece0e5b00eb7e2",
+      "fingerprint": "b1cce7c1ec273609d4464940e4a92ab7488cdde4f2feb14e5df12b14e837e507",
+      "source": "Hugging Face",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "publishedAt": "2026-12-17T19:24:18+00:00",
+      "summary": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+    },
+    {
+      "fingerprint": "5bf2c0639c141142795d6de68b814c247b0c5d6f7a9ef5184d0272d7abcd1643",
       "source": "TechCrunch AI",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
-      "publishedAt": "2026-12-16T19:13:34+00:00",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+      "publishedAt": "2026-12-17T18:29:37+00:00",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
     },
     {
-      "fingerprint": "6122653c39ef9ed9c3fb83a0dac2ed5d891e911b278b8e63a436e5b9e3fd421f",
+      "fingerprint": "5cc4835d7402b43bf138cadd098cedf2f995dc18ba0b0afe6224de515d5a82e9",
       "source": "TechCrunch AI",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
-      "publishedAt": "2026-12-16T18:00:00+00:00",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+      "publishedAt": "2026-12-17T18:09:35+00:00",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
     },
     {
-      "fingerprint": "0e5ac20d1670acd6ea69181aa9d3fdfc65d6bbc67a14bfce7f8908910c8da7db",
+      "fingerprint": "4a315a3d7bcd598c826a59438bf328f877f5dcf6af2b474f2658b174e06c47d9",
       "source": "TechCrunch AI",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
-      "publishedAt": "2026-12-16T17:39:53+00:00",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
-    },
-    {
-      "fingerprint": "b4138a6c5f054c46dbf1c77c73bfd836927acecaaf8b16df8fac758b388166ab",
-      "source": "Google DeepMind",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "publishedAt": "2026-12-16T16:00:00+00:00",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+      "publishedAt": "2026-12-17T18:00:31+00:00",
+      "summary": "The same model powering Muse's voice interactions is now available to developers."
     }
   ]
 }

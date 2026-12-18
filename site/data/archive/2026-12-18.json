@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T10:52:00.911751+00:00",
+  "sources": [
+    "Hugging Face",
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "d1f5bc6f629cddd1ef7339bef18e8c5665d65268884b7e94b69d445e6eaa3148",
+      "source": "Hugging Face",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "publishedAt": "2026-12-18T05:00:13+00:00",
+      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+    },
+    {
+      "fingerprint": "d50b0382a661235b7ed528daa98a93c51cae05e1fd25d6be0e0955a4b92ee972",
+      "source": "TechCrunch AI",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "publishedAt": "2026-12-18T01:32:25+00:00",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+    },
+    {
+      "fingerprint": "d843a47bf64d884495e23c5a1f2ba2da4d4551812d182887f2a00773910b62cb",
+      "source": "TechCrunch AI",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "publishedAt": "2026-12-18T01:02:00+00:00",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+    },
+    {
+      "fingerprint": "69a48b5ccc87888ce4baa9cdd73c12c5bcad07776dbc059f295df40d92c2a1e3",
+      "source": "TechCrunch AI",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "publishedAt": "2026-12-17T22:16:36+00:00",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+    },
+    {
+      "fingerprint": "1a0442afa7053cc52ce665dd99182e93fa1addccf53e50db347ca8e5e71a1f04",
+      "source": "TechCrunch AI",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "publishedAt": "2026-12-17T20:58:38+00:00",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+    },
+    {
+      "fingerprint": "abef2e192d036ec4911d01cbd4430848b28046a29849acfec016882b5d05473c",
+      "source": "TechCrunch AI",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "publishedAt": "2026-12-17T20:52:29+00:00",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+    },
+    {
+      "fingerprint": "8989c2b25370d583e0f58410ee0ec6ffd40743400a9b574e330c6b5fba8c6d89",
+      "source": "TechCrunch AI",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+      "publishedAt": "2026-12-17T19:55:41+00:00",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+    },
+    {
+      "fingerprint": "fb8d1b635164cde7c50f34f57f5c47472f027223385fbd3c836569761aad6dce",
+      "source": "TechCrunch AI",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+      "publishedAt": "2026-12-17T19:30:32+00:00",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes t..."
+    },
+    {
+      "fingerprint": "b1cce7c1ec273609d4464940e4a92ab7488cdde4f2feb14e5df12b14e837e507",
+      "source": "Hugging Face",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "publishedAt": "2026-12-17T19:24:18+00:00",
+      "summary": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+    },
+    {
+      "fingerprint": "5bf2c0639c141142795d6de68b814c247b0c5d6f7a9ef5184d0272d7abcd1643",
+      "source": "TechCrunch AI",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+      "publishedAt": "2026-12-17T18:29:37+00:00",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+    },
+    {
+      "fingerprint": "5cc4835d7402b43bf138cadd098cedf2f995dc18ba0b0afe6224de515d5a82e9",
+      "source": "TechCrunch AI",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+      "publishedAt": "2026-12-17T18:09:35+00:00",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+    },
+    {
+      "fingerprint": "4a315a3d7bcd598c826a59438bf328f877f5dcf6af2b474f2658b174e06c47d9",
+      "source": "TechCrunch AI",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+      "publishedAt": "2026-12-17T18:00:31+00:00",
+      "summary": "The same model powering Muse's voice interactions is now available to developers."
+    }
+  ]
+}
