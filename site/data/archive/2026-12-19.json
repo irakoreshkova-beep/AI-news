@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T10:23:10.609105+00:00",
+  "sources": [
+    "Google DeepMind",
+    "Hugging Face",
+    "OpenAI",
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "8ffe5a11ecc070162eaabe6af14c060489bde0d8b85f2b11a62206cb57a6d329",
+      "source": "TechCrunch AI",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+      "publishedAt": "2026-12-18T23:43:27+00:00",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+    },
+    {
+      "fingerprint": "6d3b1c5233d3425be8d84ab397decb202618de89a2664524a0348a4bbf2cbfd7",
+      "source": "TechCrunch AI",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "publishedAt": "2026-12-18T22:19:44+00:00",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+    },
+    {
+      "fingerprint": "2d2c7680d6fd9f276c89aaf532fa0bac3b4f550d182c67030f329d460ebb4912",
+      "source": "TechCrunch AI",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "publishedAt": "2026-12-18T20:48:26+00:00",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+    },
+    {
+      "fingerprint": "f7287391363a40627e5ca63946aaa53416f4ce726840a039ee6e6b28005df666",
+      "source": "Google DeepMind",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "publishedAt": "2026-12-18T16:00:00+00:00",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+    },
+    {
+      "fingerprint": "052d3dd46e274fbfe62785a79b1d853e41300c889f1009bfe36b8bc31969b058",
+      "source": "TechCrunch AI",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+      "publishedAt": "2026-12-18T16:00:00+00:00",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+    },
+    {
+      "fingerprint": "c94ee0dc74e258081dbdd749c18cc94cb6d3c142b0b04b9bc93c6d62dc86909d",
+      "source": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "publishedAt": "2026-12-18T11:30:00+00:00",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
+      "fingerprint": "186b49a344d41521f2c99c53079a28b1d2099f4d9e5ffcbb81d12553ec6c62c9",
+      "source": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+    },
+    {
+      "fingerprint": "3cc680d0d63ebeb12ea5ccf1d3a6583cddc843804ab37c498f70ace2527111d5",
+      "source": "OpenAI",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+    },
+    {
+      "fingerprint": "d1f5bc6f629cddd1ef7339bef18e8c5665d65268884b7e94b69d445e6eaa3148",
+      "source": "Hugging Face",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "publishedAt": "2026-12-18T05:00:13+00:00",
+      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+    }
+  ]
+}
