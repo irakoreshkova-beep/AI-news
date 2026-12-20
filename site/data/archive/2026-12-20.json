@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T10:29:38.815183+00:00",
+  "sources": [
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "177713423ce8e97b094c8a40ddb71b2a7085a27aa09895b8059750279de7a585",
+      "source": "TechCrunch AI",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "publishedAt": "2026-12-19T20:43:28+00:00",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+    },
+    {
+      "fingerprint": "d1e81f881afb43fc4886a6a265bbfe7698043c99f1d561ad9327f9361ddf0a10",
+      "source": "TechCrunch AI",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "publishedAt": "2026-12-19T20:05:57+00:00",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+    }
+  ]
+}
