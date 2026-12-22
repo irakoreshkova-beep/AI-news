@@ -1,49 +1,107 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T12:26:54.803328+00:00",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T12:17:12.041488+00:00",
   "sources": [
+    "Google DeepMind",
+    "Hugging Face",
     "TechCrunch AI"
   ],
   "items": [
     {
-      "fingerprint": "c1a74518975589923d4c2f8a7237528ce96557d3ddb989f15248c98972edcb12",
+      "fingerprint": "5b0fddc7116885f513ad11138a938144e0829c8de06ec14e5d505dc0629de09c",
       "source": "TechCrunch AI",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-      "publishedAt": "2026-12-21T01:00:00+00:00",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "publishedAt": "2026-12-21T21:55:48+00:00",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
     },
     {
-      "fingerprint": "13211a943def57f474cbba071b0aa941c9d5db2493f8e93cda87f50da49b0a9a",
+      "fingerprint": "c9b49a115c054033e54c5f633341483c5c0843706470c203cb461c088131cd9b",
       "source": "TechCrunch AI",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
-      "publishedAt": "2026-12-20T21:48:42+00:00",
-      "summary": "\"If it replaces human creativity, then there's a problem.\""
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "publishedAt": "2026-12-21T21:35:40+00:00",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
     },
     {
-      "fingerprint": "b0e6298c051cbdd9157969b64ace6e67b3b639d3050bc4df818e80839e01196c",
+      "fingerprint": "ee6d03a5cc8c621fb5ee3adceb67bd717c282274be286436264ce87ba633e1f8",
       "source": "TechCrunch AI",
-      "title": "US Senate passes new chip export controls",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
-      "publishedAt": "2026-12-20T21:05:06+00:00",
-      "summary": "The House could take up the bill on Monday."
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "publishedAt": "2026-12-21T20:14:47+00:00",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
     },
     {
-      "fingerprint": "9ce40da7d7775cf1e84fb03b863ed431040330c22c952d2d16befb60b6792a9b",
+      "fingerprint": "5c543a4319f7a05c06b39c3387325efe1490e8189035d94a876e290ea13aaed8",
       "source": "TechCrunch AI",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-      "publishedAt": "2026-12-20T17:26:34+00:00",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "publishedAt": "2026-12-21T19:30:00+00:00",
+      "summary": "Pricing will remain the same for both models."
     },
     {
-      "fingerprint": "b36fde112810ebf923dd91ff3bc5f335d05dd288973bfc08ee18e0591a51b8b6",
+      "fingerprint": "5341a4b2c51a86901498c38d6d2e8b15eaaa590b7afa8e674352b0a557fe2497",
       "source": "TechCrunch AI",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
-      "publishedAt": "2026-12-20T16:10:00+00:00",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "publishedAt": "2026-12-21T18:13:37+00:00",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
+    },
+    {
+      "fingerprint": "3987408f5419ad0cf0e12efa038968662fb6e3d8c36bf9f2d1a9f2086720e8fe",
+      "source": "Hugging Face",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "publishedAt": "2026-12-21T18:12:39+00:00",
+      "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+    },
+    {
+      "fingerprint": "ac7c17181532805ede5b5e2992ca51c7d823729a231aea7b57d45e0db161a15c",
+      "source": "TechCrunch AI",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "publishedAt": "2026-12-21T18:05:35+00:00",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+    },
+    {
+      "fingerprint": "8feee68e88e14d75a7af06cebfe8e08f9ea35ea3181aff7655a9b6a52a3edcf7",
+      "source": "TechCrunch AI",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+      "publishedAt": "2026-12-21T17:42:29+00:00",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
+    },
+    {
+      "fingerprint": "949f45f6bdf847401bf6e63c0da57b46fd97a73762bb6249ec87d02d1fd85605",
+      "source": "Hugging Face",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "publishedAt": "2026-12-21T17:08:49+00:00",
+      "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+    },
+    {
+      "fingerprint": "c0ae70a33ee26ee792bcf8dde508408f724ffb2e625df19f5d60cfd9f5c4c477",
+      "source": "TechCrunch AI",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "publishedAt": "2026-12-21T17:00:00+00:00",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+    },
+    {
+      "fingerprint": "797a15894518a2cbc20f41c34d4cf127ca60eb97d20250a03179699309ea61c5",
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "publishedAt": "2026-12-21T16:42:11+00:00",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
+    },
+    {
+      "fingerprint": "fbbe33d1d7358a4fb20029b06d19c0e774feef7dc1b1ec5f8ec685da72272123",
+      "source": "Google DeepMind",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "publishedAt": "2026-12-21T16:00:00+00:00",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
     }
   ]
 }
