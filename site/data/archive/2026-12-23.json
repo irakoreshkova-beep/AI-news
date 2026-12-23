@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T11:54:52.206333+00:00",
+  "sources": [
+    "OpenAI",
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "770f90ede32a5ffb4953549121295025507a051355c037df643900aa680331d3",
+      "source": "TechCrunch AI",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+      "publishedAt": "2026-12-22T21:13:30+00:00",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+    },
+    {
+      "fingerprint": "b7693420d687f5f08b85c376f18c2e0c8052e43207417f6793f68345c33283fb",
+      "source": "TechCrunch AI",
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+      "publishedAt": "2026-12-22T20:43:51+00:00",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
+    },
+    {
+      "fingerprint": "517e3a5bd729dd740b16d8a19285cae02785bdba827b25e491221120f86197d4",
+      "source": "OpenAI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publishedAt": "2026-12-22T19:00:00+00:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "fingerprint": "3030f1cf12bd0d1bb7086d5db9ad89c20c09e0eab9796c1b57981b2094b2ed72",
+      "source": "TechCrunch AI",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "publishedAt": "2026-12-22T16:41:50+00:00",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+    },
+    {
+      "fingerprint": "6631a5a3b3b5c3b071a2f79fa127e9323d828489e45acaff8ac5e474a1457a14",
+      "source": "TechCrunch AI",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "publishedAt": "2026-12-22T15:45:15+00:00",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+    },
+    {
+      "fingerprint": "062571b7838b698db59bd62d2cfb775120a1c96666afa7ffcaea3bcc822f3c80",
+      "source": "TechCrunch AI",
+      "title": "Are we in the middle of the next crypto war?",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
+      "publishedAt": "2026-12-22T15:00:00+00:00",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
+    },
+    {
+      "fingerprint": "214fdecb33089ccb789e4db10917e7e3fec3c7c1d6a894b81620d0a73b9b5da2",
+      "source": "TechCrunch AI",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+      "publishedAt": "2026-12-22T13:33:18+00:00",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+    },
+    {
+      "fingerprint": "65a0e2c433e2349cb9d105033d0a744371320b6f6b119c4d9c9a3b5b2964432f",
+      "source": "OpenAI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "publishedAt": "2026-12-22T12:00:00+00:00",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+    }
+  ]
+}
