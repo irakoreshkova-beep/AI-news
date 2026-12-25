@@ -1,41 +1,33 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T11:59:57.141605+00:00",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T11:51:32.699350+00:00",
   "sources": [
     "TechCrunch AI"
   ],
   "items": [
     {
-      "fingerprint": "b41cbe2ba348f60b766f8ab84ea82438a7a2be26162f747e40d233e7134ee03d",
+      "fingerprint": "6894c37961de22f646d464f5eb313c44fdfc75139d81c97829a92d99d4551af6",
       "source": "TechCrunch AI",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-      "publishedAt": "2026-12-23T22:19:38+00:00",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "publishedAt": "2026-12-24T22:32:42+00:00",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
     },
     {
-      "fingerprint": "eccd38e917a430453d008709d9966c694f51203c913c1d6b6c423d99a49e1911",
+      "fingerprint": "978c67b118c8e676d4d437f3a722f273d9bca019507fbfa6af2cb2b4f27ec67a",
       "source": "TechCrunch AI",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-      "publishedAt": "2026-12-23T18:51:10+00:00",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+      "title": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+      "publishedAt": "2026-12-24T16:01:28+00:00",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
     },
     {
-      "fingerprint": "405e8a5895ebb48c453061df8d597826a5a1d0d2555e81ff4a0e7dbe0e3ee1dd",
+      "fingerprint": "8fca18963834141f13b82c9e20bf0ccc2bed59382bceaa31df3e781eb2ffebac",
       "source": "TechCrunch AI",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
-      "publishedAt": "2026-12-23T18:12:10+00:00",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
-    },
-    {
-      "fingerprint": "ecf6d2f862aa433a5bff39e334e9aeefe1813fb7507bb2dc82d19e98bd57c169",
-      "source": "TechCrunch AI",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
-      "publishedAt": "2026-12-23T16:43:29+00:00",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "publishedAt": "2026-12-24T15:00:00+00:00",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
     }
   ]
 }
