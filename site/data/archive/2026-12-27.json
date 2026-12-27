@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T11:29:47.614229+00:00",
+  "sources": [
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "124c869883260e8ab64fee9a1e717453de39671e54f37aec39dbcd9662a94326",
+      "source": "TechCrunch AI",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "publishedAt": "2026-12-26T21:30:32+00:00",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+    },
+    {
+      "fingerprint": "8481f54dfac33bd7da070202a4fcd26a15d94165d3d276ed49df09965522221f",
+      "source": "TechCrunch AI",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "publishedAt": "2026-12-26T18:25:12+00:00",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    }
+  ]
+}

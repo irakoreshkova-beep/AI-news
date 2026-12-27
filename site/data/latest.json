@@ -1,17 +1,25 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T11:20:53.791082+00:00",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T11:29:47.614229+00:00",
   "sources": [
     "TechCrunch AI"
   ],
   "items": [
     {
-      "fingerprint": "f89c040cc6330d672852bdb1cf1b50655c567283d7c6255f46b5f44724e90ef4",
+      "fingerprint": "124c869883260e8ab64fee9a1e717453de39671e54f37aec39dbcd9662a94326",
       "source": "TechCrunch AI",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "publishedAt": "2026-12-25T23:25:29+00:00",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "publishedAt": "2026-12-26T21:30:32+00:00",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+    },
+    {
+      "fingerprint": "8481f54dfac33bd7da070202a4fcd26a15d94165d3d276ed49df09965522221f",
+      "source": "TechCrunch AI",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "publishedAt": "2026-12-26T18:25:12+00:00",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
     }
   ]
 }
