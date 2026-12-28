@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T13:46:31.668435+00:00",
+  "sources": [
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "2e60b6e9a052ddf133e3340d0cbecbbeac40d81f40708a0a4e5e50a1ca499789",
+      "source": "TechCrunch AI",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "publishedAt": "2026-12-27T22:15:00+00:00",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+    },
+    {
+      "fingerprint": "d9d01f91dead03a6e59fef3b870a91b1fc61ab58f11875beb71c96420f6fa7ac",
+      "source": "TechCrunch AI",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "publishedAt": "2026-12-27T19:32:22+00:00",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
+    {
+      "fingerprint": "e61dedbc537678c74591038f8be0b7331b062f87a4446993a2b59b20b1745816",
+      "source": "TechCrunch AI",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "publishedAt": "2026-12-27T17:00:00+00:00",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+    }
+  ]
+}
