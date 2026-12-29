@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T13:11:51.195080+00:00",
+  "sources": [
+    "Google DeepMind",
+    "TechCrunch AI"
+  ],
+  "items": [
+    {
+      "fingerprint": "3d2391d83eecb8f9316dbcbec2bfaa85ff56b6a8b0da10d8b1c475b1b71944a9",
+      "source": "TechCrunch AI",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "publishedAt": "2026-12-28T22:30:28+00:00",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+    },
+    {
+      "fingerprint": "276533696eefc69610ccc739001e676973eec3751e9d56af2a405aaabf81568a",
+      "source": "TechCrunch AI",
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "publishedAt": "2026-12-28T21:27:00+00:00",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+    },
+    {
+      "fingerprint": "e86429f17e8923b1de40e9ec36333c75bf2979305dcb4425997c788a46cdb054",
+      "source": "TechCrunch AI",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "publishedAt": "2026-12-28T20:33:01+00:00",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+    },
+    {
+      "fingerprint": "e63c153fdbfcf0facd861c1271c0e4296e4268de563ec94f52b444d175d26402",
+      "source": "Google DeepMind",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "publishedAt": "2026-12-28T16:00:00+00:00",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
+    }
+  ]
+}

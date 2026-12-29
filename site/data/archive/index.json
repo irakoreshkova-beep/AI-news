@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "date": "2026-12-29",
+      "file": "data/archive/2026-12-29.json",
+      "count": 4
+    },
+    {
       "date": "2026-12-28",
       "file": "data/archive/2026-12-28.json",
       "count": 3
@@ -444,11 +449,6 @@
       "date": "2026-09-28",
       "file": "data/archive/2026-09-28.json",
       "count": 4
-    },
-    {
-      "date": "2026-09-27",
-      "file": "data/archive/2026-09-27.json",
-      "count": 3
     }
   ]
 }
