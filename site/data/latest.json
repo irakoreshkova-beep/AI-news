@@ -1,42 +1,66 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T13:11:51.195080+00:00",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T12:24:34.465750+00:00",
   "sources": [
     "Google DeepMind",
     "TechCrunch AI"
   ],
   "items": [
     {
-      "fingerprint": "3d2391d83eecb8f9316dbcbec2bfaa85ff56b6a8b0da10d8b1c475b1b71944a9",
+      "fingerprint": "343fe30b5708e27b8bcd138059f03379b65e88b7b25152d179dc50fb63dcf45a",
       "source": "TechCrunch AI",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
-      "publishedAt": "2026-12-28T22:30:28+00:00",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "publishedAt": "2026-12-30T00:02:26+00:00",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
     },
     {
-      "fingerprint": "276533696eefc69610ccc739001e676973eec3751e9d56af2a405aaabf81568a",
+      "fingerprint": "f13382507cfdef1fcb9aec218c4184557e2d8d488163bb8cef2ee6e77b09c17f",
       "source": "TechCrunch AI",
-      "title": "Can a word-guessing game keep AI under control?",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
-      "publishedAt": "2026-12-28T21:27:00+00:00",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "publishedAt": "2026-12-29T23:23:56+00:00",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
     },
     {
-      "fingerprint": "e86429f17e8923b1de40e9ec36333c75bf2979305dcb4425997c788a46cdb054",
+      "fingerprint": "3e964bc702e41ae62102dd0eebd3f8f95e9b4b7fef7d3eee1816e1b97b0f51cb",
       "source": "TechCrunch AI",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
-      "publishedAt": "2026-12-28T20:33:01+00:00",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "publishedAt": "2026-12-29T20:15:00+00:00",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
     },
     {
-      "fingerprint": "e63c153fdbfcf0facd861c1271c0e4296e4268de563ec94f52b444d175d26402",
+      "fingerprint": "b9b1ec53c59c669580a57be7fe69f4b4490ae43a72f0008ae3852cf97d9745ab",
+      "source": "TechCrunch AI",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "publishedAt": "2026-12-29T16:05:00+00:00",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+    },
+    {
+      "fingerprint": "e3aab4d4876b5e63f19e13c0e31acdeb31be0c0770cb2b3e097872f55ea8f70b",
+      "source": "TechCrunch AI",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "publishedAt": "2026-12-29T15:45:00+00:00",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+    },
+    {
+      "fingerprint": "ff5ec53e5c5d1b1d9b5360178c29d7e520748cc6567f467d5cf8e43f1fa7f8ed",
       "source": "Google DeepMind",
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-      "publishedAt": "2026-12-28T16:00:00+00:00",
-      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
+      "title": "60 of our biggest announcements in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "publishedAt": "2026-12-29T15:00:00+00:00",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+    },
+    {
+      "fingerprint": "1bb4e611a5981064d7e7cd91e42a93cca52e6f6110ed7c87cae67537f36cff0b",
+      "source": "Google DeepMind",
+      "title": "The latest AI news we announced in December 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "publishedAt": "2026-12-29T15:00:00+00:00",
+      "summary": "Here are Google’s latest AI updates from December 2026"
     }
   ]
 }
